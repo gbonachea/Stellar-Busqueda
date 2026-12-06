@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Stellar Búsqueda
+Comment=Busca archivos, carpetas y contenido
+Exec=stellarbusqueda
+Icon=stellarbusqueda
+Terminal=false
+Type=Application
+StartupNotify=true
+StartupWMClass=stellarbusqueda
+Categories=Utility;FileTools;
+

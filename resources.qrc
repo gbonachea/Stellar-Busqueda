@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="app-icon">icons/stellarbusqueda.png</file>
+        <file alias="stellar-theme">resources/stellar.qss</file>
+        <file alias="chevron-down">resources/chevron-down.svg</file>
+        <file alias="chevron-up">resources/chevron-up.svg</file>
+    </qresource>
+</RCC>
