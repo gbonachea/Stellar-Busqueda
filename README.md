@@ -2,6 +2,9 @@
 
 Aplicación de escritorio para buscar archivos y carpetas en Linux usando lenguaje natural, filtros y vista previa.
 
+<img width="1585" height="992" alt="Stellar Busqueda" src="https://github.com/user-attachments/assets/eef91b91-7009-4f66-99e0-270ee5ecf8fa" />
+
+
 ## Características
 
 - Búsqueda por nombre, frases entre comillas y contenido de archivos de texto.
